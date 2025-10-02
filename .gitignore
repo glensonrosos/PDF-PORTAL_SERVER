@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+.tmp/
+.temp/
+
+# Runtime uploads and logs
+uploads/
+logs/
+*.log
+
+# Testing / Coverage
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / Secrets
+.env
+.env.*.local
+
+# Cache
+.cache/
+.eslintcache
+
+# Misc
+*.local
