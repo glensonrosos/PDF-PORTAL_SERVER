@@ -34,4 +34,4 @@ app.use('/api/admin', adminRoutes);
 app.get('/api/health', (req, res) => res.json({ ok: true }));
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Server listening on http://10.0.1.221:${PORT}`));
+app.listen(PORT, () => console.log(`Server listening on http://10.0.1.249:${PORT}`));
